@@ -1,0 +1,73 @@
+@use "@/app/scss/global/variables" as *;
+
+.rating {
+  z-index: 1;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: -12px;
+  left: -12px;
+  display: flex;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 24px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: $color-slate-blue;
+  background-color: $color-white;
+  border-radius: 50px;
+  pointer-events: none;
+  width: fit-content;
+
+  svg {
+    width: 16px;
+    height: 16px;
+    color: $color-white;
+  }
+
+  span {
+    display: flex;
+  }
+
+  &--gray {
+    background: $color-funky-gray;
+  }
+
+  &--green {
+    background: $color-forest-green;
+  }
+
+  &--gold {
+    background: $color-gold;
+  }
+
+  &--red {
+    background: $color-solid-red;
+  }
+}
+
+
+.styled {
+  position: static;
+  gap: 4px;
+  padding: 4px 12px;
+  color: $color-white;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  border-radius: 16px;
+}
+
+.rating--small {
+  display: flex;
+  font-size: 12px;
+  line-height: 16px;
+  padding: 2px 8px;
+
+  svg {
+    width: 10px;
+    height: 10px;
+  }
+}

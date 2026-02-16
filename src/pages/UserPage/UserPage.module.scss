@@ -1,0 +1,138 @@
+@use "@/app/scss/global/variables" as *;
+
+.userPage {
+  padding: 64px 0 160px;
+}
+
+.container {
+  width: 100%;
+}
+
+.title {
+  margin: 0 0 64px;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  color: $color-white;
+}
+
+.tabs {
+  display: flex;
+  gap: 64px;
+  margin-bottom: 64px;
+}
+
+.tab {
+  display: flex;
+  gap: 8px;
+  padding: 8px 0;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  color: $color-white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: color $transition-300;
+
+  &.active {
+    border-bottom: 1.5px solid $color-awesome;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: $color-ryleigh;
+  }
+
+}
+
+.title {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+.list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px 40px;
+}
+
+.item {
+  position: relative;
+  max-width: 224px;
+  height: 336px;
+}
+
+.buttonRemove {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+  position: absolute;
+  background: $color-white;
+  border: none;
+  color: $color-black;
+  border-radius: 30px;
+  top: -12px;
+  right: -12px;
+  cursor: pointer;
+  transition: opacity $transition-300;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 0.6;
+  }
+}
+
+.column {
+  flex: 1;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 64px;
+}
+
+.infoItem {
+  display: flex;
+  gap: 16px;
+}
+
+.image {
+  width: 60px;
+  height: 60px;
+  background: $color-white-50;
+  border-radius: 30px;
+  color: $color-white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.infoWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  color: $color-white;
+}
+
+.text {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: $color-white;
+}

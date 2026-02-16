@@ -1,0 +1,186 @@
+@use "@/app/scss/global/variables" as *;
+@use "@/app/scss/global/mixins" as *;
+
+a {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  color: $color-white;
+  text-decoration: none;
+  transition: color $transition-300;
+
+  &:hover,
+  &:focus-visible {
+    color: $color-ryleigh;
+  }
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+  padding: 24px 0;
+  align-items: center;
+  justify-content: space-between;
+
+  @include vp-767 {
+    gap: 20px;
+    padding: 16px 0;
+  }
+}
+
+.headerLogo {
+  width: 144px;
+  height: 32px;
+
+  @include vp-767 {
+    display: none;
+  }
+}
+
+.headerLogoMobile {
+  display: none;
+
+  @include vp-767 {
+    display: flex;
+    width: 81px;
+    height: 18px;
+  }
+}
+
+.navWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+  width: 100%;
+
+  @include vp-767 {
+    justify-content: flex-end;
+    gap: 20px;
+  }
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+}
+
+.navLink {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  color: $color-white;
+  padding: 7px 0 8px;
+}
+
+.navLinkActive {
+  border-bottom: 1.5px solid $color-awesome ;
+
+  @include vp-767 {
+    border: none;
+  }
+}
+
+.homePageLink {
+  @include vp-767 {
+    display: none;
+  }
+}
+
+.linkLabel {
+  @include vp-767 {
+    display: none;
+  }
+}
+
+.linkIcon {
+  display: none;
+  width: 24px;
+  height: 24px;
+  color: $color-white;
+
+  @include vp-767 {
+    display: flex;
+  }
+}
+
+.searchWrap {
+  position: relative;
+  flex: 1;
+
+  @include vp-767 {
+    flex: none;
+  }
+}
+
+.search {
+  display: flex;
+  width: 100%;
+  padding: 12px 16px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  background: $color-rich-gray;
+  border-radius: 8px;
+  border: none;
+  outline: 1px solid transparent;
+  color: $color-white;
+  transition: outline-color $transition-300;
+
+  @include vp-767 {
+    display: none;
+  }
+
+  +svg {
+    color: $color-white-50;
+    transition: color $transition-300;
+
+    @include vp-767 {
+      display: none;
+    }
+  }
+
+  &::placeholder {
+    color: $color-white-50;
+    transition: color $transition-300;
+  }
+
+  &:hover,
+  &:focus-visible {
+    outline-color: $color-ryleigh;
+
+    &::placeholder {
+      color: $color-white-40;
+    }
+
+    ~svg {
+      color: $color-ryleigh;
+    }
+  }
+
+  &:not(:placeholder-shown) {
+    ~svg {
+      color: $color-white;
+    }
+  }
+}
+
+.searchButton {
+  display: none;
+  border: none;
+  background: none;
+
+  @include vp-767 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+}
+
+.loader {
+  opacity: 0.2;
+}

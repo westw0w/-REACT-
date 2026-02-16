@@ -1,0 +1,72 @@
+@use "@/app/scss/global/variables" as *;
+@use "@/app/scss/global/mixins" as *;
+
+.btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 48px;
+  gap: 12px;
+  background-color: $color-white;
+  border: none;
+  outline: 1px solid $color-black;
+  color: $color-black;
+  border-radius: 28px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  cursor: pointer;
+  transition: all $transition-300;
+
+  &:disabled {
+    cursor: default;
+    pointer-events: none;
+    background-color: $color-black-silver;
+    outline: 1px solid $color-black-40;
+    color: $color-white-50
+  }
+
+  &:hover,
+  :focus-visible {
+    background-color: $color-white;
+    outline: 1px solid $color-black;
+    color: $color-black;
+
+    & .icon {
+      color: $color-black;
+    }
+  }
+}
+
+.primary {
+  background-color: $color-eliana;
+  color: $color-white;
+  outline: none;
+
+  &:disabled {
+    background-color: $color-fiord;
+    color: $color-white-50;
+  }
+}
+
+.secondary {
+  background-color: $color-rich-gray;
+  outline: 1px solid $color-black-40;
+  color: $color-white;
+
+  @include vp-767 {
+    padding: 16px 40px;
+  }
+}
+
+.xs {
+  padding: 16px 22px;
+  background-color: $color-dark-charcoal;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  color: $color-white;
+}

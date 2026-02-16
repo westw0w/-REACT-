@@ -1,0 +1,27 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": {
+    "types": [
+      "vite/client",
+      "vite-plugin-svgr/client",
+      "vite-plugin-svg-icons/client"
+    ],
+    "baseUrl": ".", // Базовый путь
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ], // Сопоставляем @/ с src/
+      "~/*": [
+        "./public*"
+      ] // Сопоставляем ~/ с src/assets/
+    }
+  },
+}

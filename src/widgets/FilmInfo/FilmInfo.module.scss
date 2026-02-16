@@ -1,0 +1,41 @@
+@use "@/app/scss/global/variables" as *;
+
+.filmInfo {
+  padding: 40px 0 120px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  color: $color-white;
+  margin: 0 0 64px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  gap: 30px;
+}
+
+.item {
+  display: flex;
+  gap: 8px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  color: $color-white;
+}
+
+.header {
+  min-width: 135px;
+}
+
+.lineDotted {
+  display: inline-block;
+  border-bottom: 1px dotted;
+  min-width: 177px;
+}

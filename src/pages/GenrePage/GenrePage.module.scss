@@ -1,0 +1,26 @@
+@use "@/app/scss/global/variables" as *;
+@use "@/app/scss/global/mixins" as *;
+
+.title {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  margin: 0;
+
+  @include vp-767 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+
+.text {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  margin: 0;
+
+  @include vp-767 {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}

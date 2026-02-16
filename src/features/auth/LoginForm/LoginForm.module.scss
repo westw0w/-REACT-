@@ -1,0 +1,57 @@
+@use "@/app/scss/global/variables" as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.inputIcon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: $color-black-40;
+  transition: color $transition-300;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 12px 12px 44px;
+  border: 1px solid $color-black-40;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: outline $transition-300;
+
+  &:hover,
+  &:focus-visible {
+    outline: none;
+    border-color: $color-ryleigh;
+
+    &+.inputIcon {
+      color: $color-ryleigh;
+    }
+  }
+
+  &.inputError {
+    border-color: $color-baby-red;
+
+    &:hover,
+    &:focus-visible {
+      border-color: $color-baby-red;
+    }
+
+    &+.inputIcon {
+      color: $color-baby-red;
+    }
+  }
+}
+
+.error {
+  color: $color-baby-red;
+  text-align: center;
+}

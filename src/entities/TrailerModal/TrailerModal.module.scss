@@ -1,0 +1,119 @@
+@use "@/app/scss/global/variables" as *;
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+
+}
+
+.modalContent {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  width: 960px;
+  max-width: 90vw;
+
+}
+
+.videoContainer {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+
+  &:hover .videoIconField {
+    opacity: 1;
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: 0;
+  right: -24px;
+  transform: translateX(100%);
+  border: none;
+  background-color: $color-white;
+  border-radius: 24px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.buttonIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.video {
+  width: 100%;
+  height: 540px;
+  max-width: 960px;
+  max-height: calc(90vh - 80px);
+  border-radius: 8px;
+  aspect-ratio: 16 / 9;
+  border: 1px solid $color-white-50;
+  pointer-events: none;
+  user-select: none;
+}
+
+.videoIconField {
+  padding: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: $color-white;
+  border-radius: 40px;
+  opacity: 0;
+
+}
+
+.paused {
+  opacity: 1;
+}
+
+
+.videoIcon {
+  width: 40px;
+  height: 40px;
+  color: $color-black;
+}
+
+.videoTitleWrapper {
+  width: 100%;
+  position: absolute;
+  bottom: 24px;
+  left: 0;
+  padding: 0 20px;
+}
+
+.videoTitle {
+  padding: 24px 40px;
+  color: $color-white;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  background-color: $color-true-black;
+}
+
+.loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: $color-rich-gray;
+}

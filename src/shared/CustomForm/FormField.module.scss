@@ -1,0 +1,24 @@
+@use "@/app/scss/global/variables" as *;
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+  position: relative;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.errorText {
+  position: absolute;
+  bottom: -19px;
+  left: 0;
+  color: $color-baby-red;
+  font-size: 14px;
+  text-align: center;
+}

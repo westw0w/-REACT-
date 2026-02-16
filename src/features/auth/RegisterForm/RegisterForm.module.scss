@@ -1,0 +1,81 @@
+@use "@/app/scss/global/variables" as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin: 0 0 24px;
+  color: $color-black;
+}
+
+.inputIcon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: $color-black-40;
+  transition: color $transition-300;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 12px 12px 44px;
+  border: none;
+  outline: 1px solid $color-black-40;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: outline $transition-300;
+
+  &:hover,
+  &:focus-visible {
+    outline-color: $color-ryleigh;
+
+    &+.inputIcon {
+      color: $color-ryleigh;
+    }
+  }
+
+  &.inputError {
+    outline-color: $color-baby-red;
+
+    &:hover,
+    &:focus-visible {
+      outline-color: $color-baby-red;
+    }
+
+    &+.inputIcon {
+      color: $color-baby-red;
+    }
+  }
+}
+
+.successMessage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+
+.successTitle {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  color: $color-black;
+}
+
+.successText {
+  font-size: 16px;
+  color: $color-black;
+  margin: 0;
+}
